@@ -1,5 +1,10 @@
 # 3D Game Scene Direction Brief Skill for Gemini
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+
 A 3D game scene direction brief skill for Gemini that directs an original 3D game scene: layout, lighting, camera, and playable space.
 
 This 3D game scene direction brief is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable 3D game scene direction brief workflow instead of improvising each time.
